@@ -27,7 +27,7 @@ const navItems = [
 const Sidebar = ({ isOpen, onClose }) => {
 	return (
 		<aside
-			className={`sidebar-responsive fixed top-0 left-0 z-50 flex h-screen w-70 flex-col overflow-hidden px-7 py-11.5 transition-transform duration-300 ease-out ${
+			className={`sidebar-responsive fixed top-0 left-0 z-50 flex h-screen w-70 flex-col overflow-hidden px-7 py-11.5 transition-transform duration-300 ease-out min-[1367px]:translate-x-0 min-[1367px]:z-30 ${
 				isOpen ? 'translate-x-0' : '-translate-x-full'
 			}`}
 			style={{ backgroundColor: 'var(--navbar-bg)' }}

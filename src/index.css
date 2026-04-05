@@ -79,9 +79,6 @@ body {
 	}
 
 	.sidebar-responsive {
-		z-index: 30;
-		translate: 0 !important;
-		transform: translateX(0) !important;
 	}
 
 	.layout-main {
